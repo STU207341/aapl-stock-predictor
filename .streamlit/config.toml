@@ -1,0 +1,23 @@
+# Streamlit settings for AAPL Stock Insight (public app)
+
+[server]
+# Largest upload accepted, in megabytes (SR1).
+maxUploadSize = 5
+# Cross-Site Request Forgery protection (SR3).
+enableXsrfProtection = true
+# Do not run in development mode on the server.
+runOnSave = false
+
+[browser]
+# Do not send usage statistics (SR5, privacy by design).
+gatherUsageStats = false
+
+[client]
+# Hide the developer menu items from public visitors.
+toolbarMode = "viewer"
+showErrorDetails = false
+
+[theme]
+base = "light"
+primaryColor = "#0072B2"
+font = "sans serif"

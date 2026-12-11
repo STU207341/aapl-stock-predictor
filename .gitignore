@@ -1,0 +1,14 @@
+# Secrets must never be committed to the public repository (SR2).
+.streamlit/secrets.toml
+.env
+*.token
+
+# Python and notebook clutter
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Generated files
+*.joblib
+*.pdf
